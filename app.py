@@ -48,6 +48,11 @@ EVENTS = {
         "date": "11/14/2026",
         "revenue": 860.91
     },
+    
+    "Foward City Church": {
+        "date": "12/1/2026",
+        "revenue": 265
+    },
 
     "Pretty in Vintage": {
         "date": "11/22/2026",
@@ -439,7 +444,7 @@ def show_event(selected_event_name):
 # EVENT TABS
 # -------------------------
 
-home_tab, greenville_tab, augusta_tab, ageless_tab, augusta2_tab, thriftstreet_tab, prettyintinvintage_tab = st.tabs(
+home_tab, greenville_tab, augusta_tab, ageless_tab, augusta2_tab, thriftstreet_tab, fowardcitychurch_tab, prettyintinvintage_tab = st.tabs(
     [
         "🏠 Home",
         "Greenville",
@@ -447,6 +452,7 @@ home_tab, greenville_tab, augusta_tab, ageless_tab, augusta2_tab, thriftstreet_t
         "Ageless",
         "Augusta Pt. 2",
         "Thrift Street Pt. 2",
+        "Foward City Church",
         "Pretty in Vintage"
     ]
 )
@@ -468,7 +474,7 @@ with home_tab:
 
     st.divider()
 
-    col1, col2, col3, col4, col5, col6 = st.columns(6)
+    col1, col2, col3, col4, col5, col6, col7 = st.columns(7)
 
     with col1:
         st.write("**Greenville**")
@@ -496,6 +502,11 @@ with home_tab:
         st.write("Completed")
 
     with col6:
+        st.write("**Foward City Church**")
+        st.write("📅 December 1, 2026")
+        st.write("Completed")
+
+    with col7:
         st.write("**Pretty in Vintage**")
         st.write("📅 November 22, 2026")
         st.write("Upcoming")
@@ -537,6 +548,13 @@ with augusta2_tab:
 
 with thriftstreet_tab:
     show_event("Thrift Street Pt. 2")
+
+# -------------------------
+# Foward City Church
+# -------------------------
+
+with fowardcitychurch_tab:
+    show_event("Foward City Church")
 
 
 # -------------------------
