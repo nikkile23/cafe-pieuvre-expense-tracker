@@ -56,7 +56,7 @@ EVENTS = {
 
     "Pretty in Vintage": {
         "date": "12/5/2026",
-        "revenue": 404.51
+        "revenue": 444.51
     },
 
     "Augusta Pt. 3": {
@@ -580,5 +580,5 @@ with prettyintinvintage_tab:
 # -------------------------
 with augusta3_tab:
     show_event("Augusta Pt. 3")
-    
+
 
