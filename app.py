@@ -55,8 +55,8 @@ EVENTS = {
     },
 
     "Pretty in Vintage": {
-        "date": "11/22/2026",
-        "revenue": 0
+        "date": "12/5/2026",
+        "revenue": 404.51
     }
 }
 
@@ -508,7 +508,7 @@ with home_tab:
 
     with col7:
         st.write("**Pretty in Vintage**")
-        st.write("📅 November 22, 2026")
+        st.write("📅 December 5, 2026")
         st.write("Upcoming")
 
 
