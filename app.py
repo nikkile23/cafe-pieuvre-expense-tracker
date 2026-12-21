@@ -61,7 +61,7 @@ EVENTS = {
     
     "Pretty in Vintage Pt. 2": {
             "date": "12/19/2026",
-            "revenue": 0
+            "revenue": 67
         },
 
     "Augusta Pt. 3": {
